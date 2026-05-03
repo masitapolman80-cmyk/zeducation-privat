@@ -1,0 +1,534 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+header {
+    background: #2f5bea;
+    color: white;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+}
+
+header.scrolled {
+    background: rgba(47, 91, 234, 0.9);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right,
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.2)),
+        url('imageshero.png.png');
+}
+
+.hero-text {
+    color: rgb(44, 79, 156);
+    text-align: center;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #2f5bea;
+    border: none;
+}
+
+/* SECTION */
+.section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.blue {
+    background: #2f5bea;
+    color: white;
+}
+
+/* ABOUT */
+.about-text {
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+/* MENTOR */
+.mentor-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.mentor-card {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.mentor-card:hover {
+    transform: translateY(-10px);
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    background: #2f5bea;
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+    margin: -50px auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ========================= */
+/* SERVICES (SESUAI GAMBAR) */
+/* ========================= */
+
+#services h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: rgb(255, 255, 255);
+    margin-bottom: 40px;
+}
+
+/* GRID */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+}
+
+/* ITEM */
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f5f7fb;
+    padding: 15px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* ICON BULAT */
+.icon {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #2f5bea;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2f5bea;
+    font-size: 18px;
+}
+
+/* TEXT */
+.service-item p {
+    font-weight: 600;
+    color: #444;
+    font-size: 14px;
+}
+
+/* HOVER */
+.service-item:hover {
+    transform: translateY(-5px);
+    background: #2f5bea;
+}
+
+.service-item:hover p {
+    color: white;
+}
+
+.service-item:hover .icon {
+    background: white;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.pricing {
+    border: 2px solid #2f5bea;
+}
+
+.highlight {
+    background: #2f5bea;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ANIMASI */
+.fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BUTTON TOP */
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 12px;
+    background: #2f5bea;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    display: none;
+}
+
+/* ========================= */
+/* BUTTON WHATSAPP */
+/* ========================= */
+
+.wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.wa-btn span {
+    font-size: 16px;
+}
+
+.wa-btn:hover {
+    background: #1ebe5d;
+    transform: scale(1.05);
+}
+
+.highlight .wa-btn {
+    background: white;
+    color: #25D366;
+}
+
+.highlight .wa-btn:hover {
+    background: #f0f0f0;
+}
+
+/* ========================= */
+/* WARNA BERBEDA TAPI SENADA */
+/* ========================= */
+
+/* CARD 1 - Biru Utama */
+.mentor1 {
+    background: linear-gradient(135deg, #2f5bea, #4a7bff);
+    color: white;
+}
+
+/* CARD 2 - Biru Soft */
+.mentor2 {
+    background: linear-gradient(135deg, #5f8cff, #7da6ff);
+    color: white;
+}
+
+/* CARD 3 - Biru Pucat Elegan */
+.mentor3 {
+    background: linear-gradient(135deg, #8fb3ff, #a9c7ff);
+    color: #1a1a1a;
+}
+
+/* TEXT BIAR KONTRAS */
+.mentor1 p,
+.mentor2 p {
+    color: #f0f0f0;
+}
+
+/* AVATAR IKUT WARNA */
+.mentor1 .avatar {
+    background: white;
+    color: #2f5bea;
+}
+
+.mentor2 .avatar {
+    background: white;
+    color: #5f8cff;
+}
+
+.mentor3 .avatar {
+    background: #2f5bea;
+    color: white;
+}
+
+/* HOVER */
+.mentor-card:hover {
+    transform: translateY(-12px) scale(1.03);
+}
+
+/* ========================= */
+/* WARNA PER SECTION (SENADA) */
+/* ========================= */
+
+/* ABOUT - Biru Muda */
+.section-about {
+    background: linear-gradient(135deg, #eaf0ff, #dbe5ff);
+}
+
+/* SERVICES - Biru Lebih Kuat */
+.section-services {
+    background: linear-gradient(135deg, #8398f5, #b0e0ff);
+}
+
+/* PRICING - Biru Fokus */
+.section-pricing {
+    background: linear-gradient(135deg, #c2d6ff, #a9c7ff);
+}
+
+/* Biar text tetap enak dibaca */
+.section-about h2,
+.section-services h2,
+.section-pricing h2 {
+    color: #2f5bea;
+}
+
+/* Optional: kasih pembeda halus */
+.section-services {
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #f5f7ff, #dfe7ff);
+    padding: 0 8%;
+}
+
+/* CONTAINER */
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* TEXT */
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #1a1a1a;
+}
+
+.hero-text p {
+    margin-top: 15px;
+    color: #555;
+}
+
+/* BUTTON */
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn-primary {
+    background: #7b61ff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    margin-right: 10px;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid #7b61ff;
+    padding: 12px 25px;
+    border-radius: 25px;
+    color: #7b61ff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    background: linear-gradient(135deg, #eef2ff, #dbe5ff);
+    position: relative;
+}
+
+/* CONTAINER */
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* TEXT */
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: #1e3a8a;
+}
+
+/* BUTTON */
+.btn-main {
+    margin-top: 20px;
+    background: #2f5bea;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    background: linear-gradient(135deg, #eef2ff, #dbe5ff);
+    position: relative;
+}
+
+/* CONTAINER */
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* TEXT */
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: #1e3a8a;
+}
+
+/* BUTTON */
+.btn-main {
+    margin-top: 20px;
+    background: #2f5bea;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+}
+
+.hero {
+    height: 100vh;
+    position: relative;
+
+    background: url('imageshero.png.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    /* atur gelapnya */
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+}
+
+.btn-secondary {
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #2f5bea;
+}
